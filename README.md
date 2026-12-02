@@ -3,6 +3,19 @@ A collection of my certifications
 ---
 
 ## 2026
+
+### Quiz & Participation Certificates
+**Naukri Campus-GenQuezt: World Statistics Day**
+
+- **Type:** Participation Certificate
+- **Organization:** Naukri Campus
+- **Event:** GenQuezt: World Statistics Day
+- **Recognition:** Participated in the World Statistics Day event.
+- **Date:** 18 October 2026
+- **Certificate:** [View Certificate](./certificates/2026-10-Naukri-Campus-GenQuezt-World-Statistics-Day.png)
+
+---
+
 ### Quiz & Participation Certificates
 **Unstop Quizverse 2026**
 
@@ -71,7 +84,18 @@ A collection of my certifications
 * **Certificate:** [View Certificate](./certificates/2026-09-simplilearn-generative-ai-literacy.png)
 
 ---
+###  Innovation & Ideation Certificates
+**Google Gemini- Fund My Crazy: Grand Ideation Night**
 
+* **Type:** Participation Certificate
+* **Organization:** CampusCrew
+* **Event:** Google Gemini's Fund My Crazy: Grand Ideation Night
+* **Recognition:** Selected to participate in the global ideation event.
+* **Date:** 5 September 2026
+* **Certificate:** [View Certificate](./certificates/2026-09-Google-Gemini-Fund-My-Crazy-Grand-Ideation-Night.png)
+
+---
+  
 ###  Course & Assessment Certificates
 **What Is Generative AI? — LinkedIn Learning**
 
